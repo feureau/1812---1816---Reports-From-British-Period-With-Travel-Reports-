@@ -5,8 +5,14 @@
 *.mp4
 *.MOV
 *.mov
+*.tif
+*.TIF
+*.tiff
+*.TIFF
 raw/
 cr3/
+tif/
+tiff/
 
 # Python & IDE
 __pycache__/
